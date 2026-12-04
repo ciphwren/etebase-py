@@ -1,5 +1,10 @@
 # Changelog
 
+## Version 0.33.1
+Based on etebase-py 0.32.0.
+* Renamed to `ciphwren-etebase`; moved to github.com/ciphwren; uses etebase-rs from
+  github.com/ciphwren/etebase-rs (crate `ciphwren-etebase`)
+
 ## Version 0.33.0
 Based on etebase-py 0.32.0.
 * The package is now `ciphwren-etebase` (still imported as `etebase`), released on GitHub instead
