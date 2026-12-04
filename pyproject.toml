@@ -15,7 +15,7 @@ requires-python = ">=3.9"
 dependencies = ["msgpack>=1.0.0"]
 
 [project.urls]
-Homepage = "https://github.com/nikossvnk/etebase-py"
+Homepage = "https://github.com/ciphwren/etebase-py"
 
 [tool.maturin]
 module-name = "etebase.etebase_python"

@@ -1,9 +1,9 @@
 [package]
 name = "etebase-python"
 description = "Python bindings to etebase-rs"
-homepage = "https://github.com/nikossvnk/etebase-py/"
-repository = "https://github.com/nikossvnk/etebase-py/"
-version = "0.33.0"
+homepage = "https://github.com/ciphwren/etebase-py/"
+repository = "https://github.com/ciphwren/etebase-py/"
+version = "0.33.1"
 authors = ["Tom Hacohen <tom@stosb.com>"]
 edition = "2018"
 license = "BSD-3-Clause"
@@ -16,4 +16,4 @@ crate-type = ["cdylib"]
 [dependencies]
 pyo3 = { version = "0.30", features = ["extension-module", "abi3-py39"] }
 openssl = { version = "0.10.55", features = ["vendored"] }
-etebase = { git = "https://github.com/nikossvnk/etebase-rs", rev = "3ae5348bdf29aaa2f4733f3b88d2bb5b27d330e3" }
+etebase = { package = "ciphwren-etebase", git = "https://github.com/ciphwren/etebase-rs", rev = "d9e9072a2104b66cbf198579fa00002d9ccc285d" }
