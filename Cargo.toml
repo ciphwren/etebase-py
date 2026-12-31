@@ -14,6 +14,6 @@ name = "etebase_python"
 crate-type = ["cdylib"]
 
 [dependencies]
-pyo3 = { version = "0.30", features = ["extension-module", "abi3-py39"] }
+pyo3 = { version = "0.30", features = ["extension-module", "abi3-py311"] }
 openssl = { version = "0.10.55", features = ["vendored"] }
 etebase = { package = "ciphwren-etebase", git = "https://github.com/ciphwren/etebase-rs", rev = "d9e9072a2104b66cbf198579fa00002d9ccc285d" }
