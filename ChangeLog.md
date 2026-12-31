@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+* Requires Python 3.11 or newer: Python 3.9 and 3.10 are no longer supported (they reached end of life)
+
 ## Version 0.33.1
 Based on etebase-py 0.32.0.
 * Renamed to `ciphwren-etebase`; moved to github.com/ciphwren; uses etebase-rs from

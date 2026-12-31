@@ -16,7 +16,7 @@ This package is implemented in Rust and exposes a Python API for people to use.
 
 The package is called `ciphwren-etebase`, so that it doesn't clash with EteSync's `etebase` on PyPI, and it's
 still imported as `etebase`. It isn't on PyPI: each [release](https://github.com/ciphwren/etebase-py/releases)
-has wheels for Linux (x86_64, aarch64), macOS (x86_64, arm64) and Windows (x86_64), for Python 3.9 and newer,
+has wheels for Linux (x86_64, aarch64), macOS (x86_64, arm64) and Windows (x86_64), for Python 3.11 and newer,
 and pip picks the right one from the release page:
 
 ```
@@ -45,6 +45,6 @@ pip install maturin
 maturin build --release
 ```
 
-The extension is built against the Python stable ABI (abi3), so the resulting wheel works on Python 3.9 and newer.
+The extension is built against the Python stable ABI (abi3), so the resulting wheel works on Python 3.11 and newer.
 
 For development, `maturin develop` builds and installs the package into the current virtualenv.

@@ -31,9 +31,9 @@ jobs:
 
       - uses: pypa/cibuildwheel@f9b966cfadf4109556cadc5bb39ddb72d0ce664e # v4.3.5
         env:
-          # Built against the stable ABI (PyO3's abi3-py39), so one cp39 build gives a cp39-abi3
-          # wheel that works on Python 3.9 and newer
-          CIBW_BUILD: "cp39-*"
+          # Built against the stable ABI (PyO3's abi3-py311), so one cp311 build gives a cp311-abi3
+          # wheel that works on Python 3.11 and newer
+          CIBW_BUILD: "cp311-*"
           CIBW_SKIP: "*-musllinux* *_i686 *-win32"
           CIBW_ARCHS_MACOS: "x86_64 arm64"
           CIBW_BEFORE_ALL_LINUX: >-
